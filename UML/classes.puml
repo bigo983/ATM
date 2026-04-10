@@ -1,0 +1,62 @@
+@startuml
+class Vehicle{
+    # Matricula: String
+    # midaVehicle: enum MidaVehicle
+
+
+    + getMatricula(): String
+    + getMidaVehicle(): MidaVehicle
+}
+
+Class Motocicleta{
+    + Motocicleta(matricula: String)
+}
+
+Class Camio{
+    + Camio(matricula: String)
+}
+
+Class Cotxe{
+    + Cotxe(matricula: String)
+}
+
+Class PlaçaAparcament{
+    # numero: int
+    # estat: String
+    # vehicleAparcat : Vehicle
+    # coordenada: Coordenada[]
+
+    + getNumeroPlaça(): int
+    + isEstatOcupacio(): boolean
+    + getVehicleAparcat(): Vehicle
+    + getCoordenada(): Coordenada[]
+}
+
+Class PlaçaCompacta{
+
+}
+
+Class PlaçaRegular{
+    + PlaçaRegular(numeroPlaça: int, coordenada: Coordenada[])
+
+}
+
+Class PlaçaGran{
+
+}
+Class Cordenada{
+    - x: double
+    - y: double
+
+    + getX(): double
+    + getY(): double
+}
+Motocicleta --> Vehicle
+Camio --> Vehicle
+Cotxe--> Vehicle
+Vehicle "1" -- "1" PlaçaAparcament: Aparcat
+Cordenada "*" -- PlaçaAparcament
+PlaçaGran "1" --> "1" PlaçaAparcament
+PlaçaRegular "1" --> "1" PlaçaAparcament
+PlaçaCompacta"1" --> "1" PlaçaAparcament
+@enduml

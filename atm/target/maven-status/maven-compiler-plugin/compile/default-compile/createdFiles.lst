@@ -1,0 +1,9 @@
+org\daw\atm\Banc.class
+org\daw\atm\CompteEstalvi.class
+org\daw\atm\Compte.class
+org\daw\atm\Client.class
+org\daw\atm\CompteCorrent.class
+org\daw\atm\ATM.class
+org\daw\atm\Moviment.class
+org\daw\atm\TipusMoviment.class
+org\daw\atm\Caixer.class
